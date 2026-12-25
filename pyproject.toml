@@ -1,0 +1,8 @@
+[project]
+name = "agent-harness-core"
+version = "0.1.0"
+description = "Deterministic PAL number verifier, anomaly lifecycle store, 7-day SQLite cooldown firewall, and read-only DB integrity guards."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
